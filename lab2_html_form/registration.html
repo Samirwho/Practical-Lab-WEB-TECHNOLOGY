@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+</head>
+<body>
+  <header>
+    <h1>Student Registration Portal</h1>
+  </header>
+
+  <nav aria-label="Page sections">
+    <a href="#students">Student records</a>
+    <a href="#register">Registration form</a>
+  </nav>
+
+  <main>
+    <section id="students">
+      <h2>Student records</h2>
+        <table border="1" cellpadding="6">
+          <caption><strong>Enrolled students</strong></caption>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">ID</th>
+              <th scope="col" rowspan="2">Name</th>
+              <th scope="colgroup" colspan="2">Academic details</th>
+              <th scope="col" rowspan="2">Email</th>
+            </tr>
+            <tr>
+              <th scope="col">Program</th>
+              <th scope="col">Semester</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+                <th scope="row">001</th>
+                <td>Raghaw Panth</td>
+                <td rowspan="2">BSc CSIT</td>
+                <td>2</td>
+                <td>raghawpanth.081@kathford.edu.np</td>
+            </tr>
+            <tr>
+                <th scope="row">002</th>
+                <td>Ridam Chapai</td>
+                <td>4</td>
+                <td>ridamchapai.081@kathford.edu.np</td>
+            </tr>
+            <tr>
+                <th scope="row">003</th>
+                <td>Prasun Kamati</td>
+                <td>BCA</td>
+                <td>1</td>
+                <td>prasunkamati.081@kathford.edu.np</td>
+            </tr>
+            <tr>
+                <th scope="row">004</th>
+                <td>Yunish Shrestha</td>
+                <td>BIT</td>
+                <td>3</td>
+                <td>yunishshrestha.081@kathford.edu.np</td>
+            </tr>
+            <tr>
+                <th scope="row">005</th>
+                <td>Nitesh Mandal</td>
+                <td>BBA</td>
+                <td>5</td>
+                <td>niteshmandal.081@kathford.edu.np</td>
+            </tr>
+          </tbody>
+        </table>
+    </section>
+
+    <section id="register">
+      <h2>Registration form</h2>
+      <p>Fields marked * are required.</p>
+      <form action="#register" method="get">
+        <fieldset>
+          <legend>Personal details</legend>
+          <p>
+            <label for="fullname">Full name *</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your Full Name" required minlength="3" maxlength="50"
+                   pattern="[A-Za-z][A-Za-z .'\-]*" title="Use letters, spaces, dots, apostrophes or hyphens" autocomplete="name">
+          </p>
+          <p>
+            <label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required autocomplete="email">
+          </p>
+          <p>
+            <label for="phone">Phone number *</label><br>
+            <input type="tel" 
+                    id="phone" 
+                    name="phone" 
+                    required pattern="[0-9]{10}" 
+                    maxlength="10"
+                   title="Enter exactly 10 digits" 
+                   autocomplete="tel">
+          </p>
+          <p>
+            <label for="dob">Date of birth *</label><br>
+            <input type="date" 
+                    id="dob" 
+                    name="dob"
+                    required min="1950-01-01"
+                     max="2011-12-31">
+          </p>
+          <p>
+            <span>Gender *</span><br>
+            <input type="radio"
+                  id="female"
+                  name="gender"
+                  value="female"
+                  required>
+
+            <label for="female">Female</label>
+            <input type="radio"
+                   id="male"
+                   name="gender"
+                   value="male">
+
+            <label for="male">Male</label>
+            <input type="radio"
+                  id="other"
+                  name="gender"
+                  value="other">
+
+            <label for="other">Other</label>
+          </p>
+          <p>
+            <label for="address">Address *</label><br>
+            <textarea id="address" name="address" rows="3" required minlength="5" maxlength="200"></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="program">Program *</label><br>
+          <select id="program" name="program" required>
+            <option value="">Select a program</option>
+            <option value="csit">BSc CSIT</option>
+            <option value="bca">BCA</option>
+            <option value="bit">BIT</option>
+            <option value="bba">BBA</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>Interests</legend>
+          <input type="checkbox" id="web" name="interests" value="web">
+          <label for="web">Web development</label>
+          <input type="checkbox" id="data" name="interests" value="data">
+          <label for="data">Data science</label>
+          <input type="checkbox" id="security" name="interests" value="security">
+          <label for="security">Cybersecurity</label>
+          <input type="checkbox" id="ai" name="interests" value="ai">
+          <label for="ai">Artificial intelligence</label>
+          <input type="checkbox" id="mobile" name="interests" value="mobile">
+          <label for="mobile">Mobile app development</label>
+          <input type="checkbox" id="cloud" name="interests" value="cloud">
+          <label for="cloud">Cloud computing</label>
+    
+        </fieldset>
+
+        <p>
+          <button type="submit">Register</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy 2026 Student Registration Portal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
